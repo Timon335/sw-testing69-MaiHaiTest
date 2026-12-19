@@ -4,8 +4,19 @@
 
 ## 1 เกิดอะไรขึ้น
 
-รอเขียน
+เครื่องเร่งอนุภาคอิเล็กตรอนทางการแพทย์ (เครื่องฉายรังสีรักษาโรคมะเร็ง) รุ่น Therac-25 เกิดความผิดพลาดที่เกี่ยวข้องกับซอฟต์แวร์ จนทำให้ผู้ป่วยได้รับปริมาณรังสีเกินขนาดอย่างรุนแรง (massive radiation overdoses) รวม 6 ครั้ง ส่งผลให้มีผู้ป่วยเสียชีวิตหลายคนและได้รับบาดเจ็บสาหัสอีกหลายคน
 
+บทความนี้เป็นการสอบสวนปัจจัยที่ทำให้เกิดอุบัติเหตุ รวมถึงการรับมือของผู้ใช้งาน ผู้ผลิต และหน่วยงานภาครัฐ พร้อมสรุปบทเรียนด้านวิศวกรรมระบบ วิศวกรรมซอฟต์แวร์ และการกำกับดูแลระบบที่สำคัญต่อความปลอดภัย (safety-critical systems) ซึ่งมีซอฟต์แวร์เป็นส่วนประกอบ
+
+ช่วงเวลาที่เกิดเหตุ: มิถุนายน 1985 – มกราคม 1987
+วันที่เผยแพร่บทความ: 31 กรกฎาคม 1993 
+
+แหล่งอ้างอิง
+ผู้เขียน: N.G. Leveson และ C.S. Turner
+ชื่อบทความ: An investigation of the Therac-25 accidents
+วารสาร: Computer (Volume: 26, Issue: 7, July 1993), หน้า 18–41
+สำนักพิมพ์: IEEE
+Link: https://l.facebook.com/l.php?u=https%3A%2F%2Fieeexplore.ieee.org%2Fabstract%2Fdocument%2F274940%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFVMFVrRUdnY0VPdzFSZG16c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHyzGDmy8Lqls01FyWOm5ne89b7cIjyDzV5t86RaKl0RUdaMy6kfOqDvEks7u_aem_s2N6ecTHeS3M95eFfHBypQ&h=AUCeU4r09EbPgpVBTOW4OzNX6-UCChxJAbkZD0ye9iy3cXkdppb71G7qXPKx4R2u6Oni9EeDqkSBTORuqg-2fzFoSbLmFnF4kHXgV6BMUo-GFD2AaRm9x5iYe9HVBtcJZz1xGA
 ## 2 ผลกระทบ
 
 เครื่องฉายรังสี Therac-25 มีข้อผิดพลาดในซอฟต์แวร์ ทำให้จ่ายรังสีเกินขนาดที่แพทย์กำหนดไปหลายเท่า ผลกระทบแบ่งได้เป็น 4 ด้านหลัก ๆ
