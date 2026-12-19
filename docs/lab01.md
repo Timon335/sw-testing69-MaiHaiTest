@@ -35,7 +35,7 @@ Link: https://l.facebook.com/l.php?u=https%3A%2F%2Fieeexplore.ieee.org%2Fabstrac
 
 ## 3 Error, Defect และ Failure
 
-1. Error (ความผิดพลาดของมนุษย์)
+Error (ความผิดพลาดของมนุษย์)
 อ้างอิง: หัวข้อ Root causes → Institutional causes
 1. AECL ไม่ได้นำ Software Code ไปตรวจสอบโดยผู้เชี่ยวชาญอิสระ
 2. AECL ไม่ได้พิจารณาการออกแบบ Software และประเมินความเสี่ยงที่อาจเกิดขึ้น
@@ -43,7 +43,7 @@ Link: https://l.facebook.com/l.php?u=https%3A%2F%2Fieeexplore.ieee.org%2Fabstrac
 4. บุคลากรของ AECL และผู้ควบคุมเครื่องไม่เชื่อคำร้องเรียนในช่วงแรก
 5. AECL ไม่ได้ทดสอบ Software และ Hardware ร่วมกันก่อนนำเครื่องไปประกอบที่โรงพยาบาล
 
-2. Defect (ข้อบกพร่องของระบบ)
+Defect (ข้อบกพร่องของระบบ)
 อ้างอิง: หัวข้อ Root causes → Engineering issues
 1. Nonstandard sequence of keystrokes: ระบบมีข้อบกพร่องเมื่อผู้ใช้กดปุ่มตามลำดับที่ไม่ปกติ
 2. ไม่มี Hardware Interlock: ไม่มีระบบล็อกความปลอดภัยเพื่อป้องกันลำอิเล็กตรอนพลังงานสูงทำงานโดยไม่มี Target
@@ -52,8 +52,7 @@ Link: https://l.facebook.com/l.php?u=https%3A%2F%2Fieeexplore.ieee.org%2Fabstrac
 5. Race Condition: ระบบควบคุมเครื่องและระบบรับคำสั่งจากผู้ใช้ไม่สามารถทำงานประสานกันได้อย่างถูกต้อง
 6. Arithmetic Overflow: การเพิ่มค่าตัวแปร Flag ทำให้เกิด Overflow และ Software ข้ามขั้นตอนตรวจสอบความปลอดภัย
 
-3. Failure (ความล้มเหลวของระบบ)
-อ้างอิง: หัวข้อ Problem description
+3. อ้างอิง: หัวข้อ Problem description
 1. เครื่องเปิดใช้งานลำอิเล็กตรอนพลังงานสูงแทนลำอิเล็กตรอนพลังงานต่ำที่ต้องการ
 2. เครื่องทำงานโดยไม่มีแผ่น Beam Spreader หมุนเข้ามาอยู่ในตำแหน่งที่ถูกต้อง
 3. ผู้ป่วยได้รับรังสีมากกว่าปริมาณที่กำหนดประมาณ 100 เท่า
